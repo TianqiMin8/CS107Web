@@ -1,0 +1,22 @@
+li {
+  display: inline;
+  padding: 0px 10px 0px 10px;
+}
+
+header {
+  background:url("https://tse4.mm.bing.net/th/id/OIP.YYoHkPMEw0I5NEAEmw3xyAHaEz?rs=1&pid=ImgDetMain&o=7&rm=3");
+  background-size: cover;
+  color: white;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+img {
+  margin: 40px 0px 0px 0px;
+}
+ul {
+  padding: 10x;
+  background: grey;
+}
